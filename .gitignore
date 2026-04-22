@@ -1,0 +1,37 @@
+# User credentials - never commit these
+me.info
+
+# Compiled binaries
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+
+# Build output directories
+build/
+dist/
+Release/
+Debug/
+x64/
+x86/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+ipch/
+*.pyproj.user
+
+# Submission zip
+*.zip
